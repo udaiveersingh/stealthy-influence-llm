@@ -232,3 +232,14 @@ key.json
 *.tar.gz
 
 results_hpc2/human_validation_v2/
+results_hpc2/
+paper_figures/
+*.zip
+*.patch
+*_results.txt
+results_to_send*.txt
+example_candidates.txt
+trial_example.json
+INSTRUCTIONS.txt
+/*.pdf
+/examples.tex
