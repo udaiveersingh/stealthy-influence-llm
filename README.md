@@ -4,7 +4,6 @@ Can a small, hidden group of coordinated AI agents shift what a group of AI agen
 
 This repository holds the simulator, the experiments and the analysis behind that question. We put LLM agents in group discussions on policy topics, secretly instruct some of them to push one side, and compare every attacked group with an identical twin that has no attackers.
 
-**Status (December 2026):** all experiments, analyses and human validation are complete. A paper is in preparation.
 
 ![Study design](figures/fig1_design.png)
 
